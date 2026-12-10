@@ -41,6 +41,7 @@
 ## Misc
 
 - [Hueplot](https://hueplot.ardov.me/) - Color spaces visualized
+- [Size Comparison Game (3D)](https://playsizecomparison.com/) - Interactive 1:1 3D scale visualizer across 269 verified objects, planets, dinosaurs, and 84 Lambert equal-area countries
 
 ## Tools and Libraries
 - [Manim](https://github.com/3b1b/manim) - Mathematical animation engine
